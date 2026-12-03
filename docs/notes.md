@@ -44,3 +44,47 @@ Screenshot: `screenshots/01-file-management.png`
 ### Environment Note
 
 These exercises were performed in the native macOS Terminal using the Z shell (zsh). The commands demonstrated here are also commonly used in Linux administration.
+
+
+---
+
+## Task 2: Directory Navigation
+
+### Objective
+Practice navigating the filesystem using absolute paths, relative paths, and directory inspection commands.
+
+### Commands Executed
+
+| Command | Purpose |
+|---|---|
+| `pwd` | Displays the current working directory. |
+| `cd /Users/user/devops-bootcamp--smith-/artifacts` | Navigates using an absolute path. |
+| `cd task2` | Navigates using a relative path. |
+| `cd ..` | Moves one directory level up. |
+| `cd -` | Returns to the previous working directory. |
+| `cd ~/devops-bootcamp--smith-` | Navigates to the project root using the home directory shortcut. |
+| `ls` | Lists files and directories in the current location. |
+| `find . -name "notes.md"` | Searches for a file named notes.md. |
+| `find . -type d` | Lists directories recursively. |
+
+### Results and Observations
+
+Successfully navigated between the project root, artifacts directory, and task2 directory using absolute and relative paths.
+
+The `pwd` command confirmed the current working directory. The `ls` command displayed the project contents. The `find` command located `docs/notes.md` and listed directories throughout the project, including Git's internal directories.
+
+### What I Learned
+
+- How to identify my current working directory.
+- The difference between absolute and relative paths.
+- How to navigate using cd, cd .., and cd -.
+- How to use the home directory shortcut (~).
+- How to list files and search for files and directories.
+
+### Evidence
+
+Screenshot: `screenshots/02-directory-navigation.png`
+
+### Environment Note
+
+These exercises were performed using macOS Terminal and zsh.
