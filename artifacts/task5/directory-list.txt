@@ -1,0 +1,4 @@
+total 8
+-rw-r--r--  1 user  staff   0 Dec  3 15:39 directory-list.txt
+-rw-r--r--  1 user  staff  58 Dec  3 15:39 sample.txt
+Redirection practice completed.

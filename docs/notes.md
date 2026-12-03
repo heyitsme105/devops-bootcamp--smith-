@@ -134,3 +134,62 @@ Task workspace: `artifacts/task4/`
 ### Environment
 
 Performed using macOS 14.6.1, Terminal and zsh.
+
+## Task 5: Redirection and Filtering
+
+### Objective
+Practise output redirection, input redirection, filtering, sorting and counting text using command-line tools.
+
+### Commands Practised
+
+| Command | Purpose |
+|---|---|
+| `>` | Redirect output into a file |
+| `>>` | Append output to a file |
+| `<` | Redirect file contents as input |
+| `wc -l` | Count lines |
+| `grep "apple"` | Filter lines containing apple |
+| `grep -c "apple"` | Count matching lines |
+| `sort` | Sort lines alphabetically |
+| `uniq` | Remove adjacent duplicate lines |
+| `uniq -c` | Count occurrences of unique lines |
+| `\|` | Pass output between commands |
+
+### Results
+
+Created a sample file containing nine fruit entries.
+
+- `wc -l` returned 9 lines.
+- `grep "apple"` returned three matching lines.
+- `grep -c "apple"` returned 3.
+- `sort sample.txt | uniq | wc -l` returned 5 unique fruit names.
+- `sort sample.txt | uniq -c` counted each fruit.
+- Redirected the fruit counts into `fruit-counts.txt`.
+
+### Fruit Count Results
+
+| Fruit | Occurrences |
+|---|---:|
+| apple | 3 |
+| banana | 2 |
+| grape | 1 |
+| mango | 1 |
+| orange | 2 |
+
+### Key Lessons
+
+- Redirection saves command output or supplies file input.
+- Pipes connect commands into useful workflows.
+- `grep` searches for matching text.
+- `sort` and `uniq` help organize and summarize data.
+- `wc` provides useful line counts.
+
+### Evidence
+
+Screenshot: `screenshots/05-redirection-filtering.png`
+
+Task workspace: `artifacts/task5/`
+
+### Environment
+
+Performed using macOS Terminal and zsh.
