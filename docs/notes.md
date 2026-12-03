@@ -88,3 +88,49 @@ Screenshot: `screenshots/02-directory-navigation.png`
 ### Environment Note
 
 These exercises were performed using macOS Terminal and zsh.
+
+## Task 4: Permissions and Ownership
+
+### Objective
+Practise inspecting and changing file permissions and identifying file ownership on macOS.
+
+### Commands Practised
+
+| Command | Purpose |
+|---|---|
+| `touch permissions-test.txt` | Create a test file |
+| `ls -l` | Inspect permissions, owner and group |
+| `chmod 600 permissions-test.txt` | Restrict access to the owner |
+| `chmod u+x permissions-test.txt` | Add execute permission for the owner |
+| `chmod 755 permissions-test.txt` | Set owner to full access and group/others to read and execute |
+| `whoami` | Display the current username |
+| `id` | Display user and group information |
+| `stat -f` | Inspect detailed file metadata on macOS |
+
+### Results
+
+The initial file permissions were 644 (`-rw-r--r--`).
+
+The permissions were changed to 600 (`-rw-------`), then owner execute permission was added, producing 700 (`-rwx------`).
+
+Finally, the permissions were changed to 755 (`-rwxr-xr-x`).
+
+The file owner was `user`, with the group `staff`. The account UID was 501 and the primary group ID was 20.
+
+### Key Lessons
+
+- File permissions control who can read, write or execute a file.
+- `chmod` changes file permissions.
+- `whoami` and `id` help identify the current user and groups.
+- `ls -l` displays file ownership and permissions.
+- macOS uses BSD-style `stat` options, which differ from common Linux examples.
+
+### Evidence
+
+Screenshot: `screenshots/04-permissions-ownership.png`
+
+Task workspace: `artifacts/task4/`
+
+### Environment
+
+Performed using macOS 14.6.1, Terminal and zsh.
