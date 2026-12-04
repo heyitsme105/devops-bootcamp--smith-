@@ -241,3 +241,56 @@ Task workspace: `artifacts/task6/`
 ### Environment
 
 Performed using macOS Terminal and zsh.
+
+## Task 7: Shell Scripting
+
+### Objective
+Practise creating, executing and managing Bash scripts using variables, user input, conditional statements, loops and exit codes.
+
+### Scripts Created
+
+| Script | Purpose |
+|---|---|
+| `system-info.sh` | Displays username, current directory, date and directory contents |
+| `greeting.sh` | Accepts user input and displays a personalized greeting |
+| `file-check.sh` | Checks whether a specified file exists |
+| `loop.sh` | Uses a for loop to display numbers from 1 to 5 |
+| `error-check.sh` | Checks for a required file and returns an exit status |
+
+### Concepts Practised
+
+- Bash script structure and the `#!/bin/bash` shebang.
+- Making scripts executable with `chmod +x`.
+- Variables and user input using `read`.
+- Conditional statements using `if`, `else` and `fi`.
+- File testing using `-f`.
+- Loops using `for`, `do` and `done`.
+- Exit codes using `exit` and `$?`.
+
+### Results
+
+Created and executed five Bash scripts successfully.
+
+The system information script displayed system and directory information. The greeting script accepted user input. The file-checking script confirmed that the required file existed. The loop script displayed numbers from 1 to 5.
+
+The error-checking script found the required file and returned exit code `0`, confirming successful execution.
+
+### Key Lessons
+
+- Shell scripts automate repeated command-line tasks.
+- The shebang identifies the interpreter used to run a script.
+- Variables store and reuse information.
+- Conditional statements allow scripts to make decisions.
+- Loops repeat commands.
+- Exit codes communicate whether a script succeeded or failed.
+
+### Evidence
+
+- `screenshots/07a-script-files.png`
+- `screenshots/07b-script-execution.png`
+
+Task workspace: `artifacts/task7/`
+
+### Environment
+
+Performed using macOS Terminal and zsh, with scripts executed using Bash.
