@@ -193,3 +193,51 @@ Task workspace: `artifacts/task5/`
 ### Environment
 
 Performed using macOS Terminal and zsh.
+
+## Task 6: Process Monitoring
+
+### Objective
+Practise viewing, monitoring, identifying and managing running processes using macOS Terminal.
+
+### Commands Practised
+
+| Command | Purpose |
+|---|---|
+| `ps` | Display processes associated with the current Terminal session |
+| `ps aux` | Display a broader list of running processes |
+| `head -15` | Display the first 15 lines of output |
+| `top -l 1` | Display a one-time process and system activity snapshot on macOS |
+| `pgrep -fl Terminal` | Search for processes matching Terminal |
+| `sleep 300 &` | Start a background test process |
+| `jobs -l` | Display background jobs and their process IDs |
+| `kill %1` | Send a termination signal to background job 1 |
+
+### Practical Exercise
+
+Inspected running processes using `ps` and `ps aux`.
+
+Used `top -l 1` to obtain a snapshot of system and process activity.
+
+Used `pgrep` to search for Terminal-related processes.
+
+Started a background `sleep` process, inspected it with `jobs -l`, and sent it a termination signal using `kill %1`.
+
+### Key Lessons
+
+- Every running process has a process ID (PID).
+- `ps` displays process information.
+- `top` provides system activity information.
+- Background jobs can be inspected using `jobs`.
+- The `kill` command sends signals to processes.
+- macOS uses BSD-specific options for some process-monitoring commands.
+
+### Evidence
+
+- `screenshots/06a-process-information.png`
+- `screenshots/06b-process-control.png`
+
+Task workspace: `artifacts/task6/`
+
+### Environment
+
+Performed using macOS Terminal and zsh.
